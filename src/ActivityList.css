@@ -1,0 +1,24 @@
+.activity-list__empty {
+  text-align: center;
+  padding: 48px 20px;
+  color: #94a3b8;
+}
+
+.activity-list__empty-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.activity-list__empty-title {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  font-style: italic;
+  margin: 0;
+}
+
+.activity-list__empty-sub {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-top: 6px;
+}
